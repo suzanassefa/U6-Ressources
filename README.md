@@ -22,7 +22,7 @@ Aucun compte n'est nécessaire pour télécharger.
 
 | Fichier | Ce que c'est |
 |---|---|
-| `exercice0.pkt à ` `exercice3_corrige.pkt` | Packet Tracer, exercice 0 à 3 |
+| `exercice0.pkt` à `exercice3_corrige.pkt` | Packet Tracer, exercice 0 à 3 |
 | `ex4.pcapng` | Exercice 4 : une capture de `ping`, à ouvrir dans Wireshark |
 | `exercice5a_enonce.pdf` | Exercice 5a, sur papier : lire une adresse IPv4 et son masque |
 | `exercice5b_enonce.pdf` | Exercice 5b, sur papier : calculer le réseau, la diffusion, la plage utilisable |
@@ -79,10 +79,11 @@ draw.io : sur sa page, l'icône de téléchargement, puis dans draw.io **Fichier
 
 ## Les machines virtuelles
 
-Dans les [Releases](../../releases), colonne de droite. Chaque Release donne la VM, son empreinte SHA-256
-pour vérifier le téléchargement, et la marche à suivre pour l'importer dans VirtualBox.
+Toutes dans une seule Release, [VM](../../releases/tag/VM), colonne de droite. La Release donne
+l'empreinte de chacune, pour vérifier le téléchargement, et la marche à suivre pour l'importer dans VirtualBox.
 
-| Release | Fichiers | Pour |
-|---|---|---|
-| [J03_Ressources](../../releases/tag/J03_Ressources) | `SRV-DEB.ova`, `ALP-1.ova`, `SHA256SUMS` | Le laboratoire, à partir du J03 : le serveur Debian SRV-DEB et le poste Alpine ALP-1 |
-| [S3_Ressources](../../releases/tag/S3_Ressources) | `SRV-DEB-S3.ova`, `SHA256SUMS` | Le devoir S3 du projet EEAR |
+| VM | Séance | Ce que c'est | Taille |
+|---|---|---|---|
+| [SRV-DEB.ova](../../releases/download/VM/SRV-DEB.ova) | J03 | Le serveur Debian du laboratoire | 636 Mo |
+| [ALP-1.ova](../../releases/download/VM/ALP-1.ova) | J03 | Le poste client Alpine du laboratoire | 73 Mo |
+| [SRV-DEB-S3.ova](../../releases/download/VM/SRV-DEB-S3.ova) | S3 | Le serveur d'EEAR du devoir S3 | 657 Mo |
