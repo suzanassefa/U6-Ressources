@@ -1,13 +1,14 @@
 # U6 — Les ressources
 
-Les fichiers des TP du module U6, administration des systèmes et des réseaux : une archive par journée,
-et les machines virtuelles dans les Releases. Aucun compte n'est nécessaire pour télécharger.
+Les fichiers des TP du module U6, administration des systèmes et des réseaux ont une archive par journée, et les machines virtuelles sont dans les Releases. 
+
+Aucun compte n'est nécessaire pour télécharger.
 
 ## Télécharger une archive
 
 1. Cliquez sur l'archive de la journée, dans le tableau ci-dessous.
 2. Sur sa page, cliquez sur l'icône de téléchargement, à droite (*Download raw file*).
-3. Décompressez-la : sous Windows, clic droit, puis **Extraire tout**. Elle crée un dossier à son nom.
+
 
 | Journée | Archive |
 |---|---|
@@ -21,10 +22,7 @@ et les machines virtuelles dans les Releases. Aucun compte n'est nécessaire pou
 
 | Fichier | Ce que c'est |
 |---|---|
-| `exercice0.pkt` | Packet Tracer, exercice 0 : communiquer avec un hub |
-| `exercice1_corrige.pkt` | Packet Tracer, exercice 1 : le switch et la table MAC, le réseau terminé |
-| `exercice2_corrige.pkt` | Packet Tracer, exercice 2 : le protocole ARP, le réseau terminé |
-| `exercice3_corrige.pkt` | Packet Tracer, exercice 3 : communiquer avec un routeur, le réseau terminé |
+| `exercice0.pkt à ` `exercice3_corrige.pkt` | Packet Tracer, exercice 0 à 3 |
 | `ex4.pcapng` | Exercice 4 : une capture de `ping`, à ouvrir dans Wireshark |
 | `exercice5a_enonce.pdf` | Exercice 5a, sur papier : lire une adresse IPv4 et son masque |
 | `exercice5b_enonce.pdf` | Exercice 5b, sur papier : calculer le réseau, la diffusion, la plage utilisable |
