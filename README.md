@@ -46,8 +46,6 @@ Aucun compte n'est nécessaire pour télécharger.
 | `panne` | Les tickets de dépannage réseau. Déjà installé dans SRV-DEB : `sudo panne`. La copie sert à le réinstaller |
 | `raccourci` | Rattraper le TP à un point d'étape : `sudo raccourci comptes`, `partages` ou `interfaces`. Déjà installé dans SRV-DEB |
 
-Les VM SRV-DEB et ALP-1 : la Release `J03_Ressources`, plus bas.
-
 ## J04 — DHCP et DNS
 
 | Fichier | Ce que c'est |
