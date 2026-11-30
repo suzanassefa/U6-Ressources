@@ -6,17 +6,15 @@ Aucun compte n'est nécessaire pour télécharger.
 
 ## Télécharger une archive
 
-1. Cliquez sur l'archive de la journée, dans le tableau ci-dessous.
-2. Sur sa page, cliquez sur l'icône de téléchargement, à droite (*Download raw file*).
-
+Cliquez sur l'archive de la journée, dans le tableau ci-dessous : le téléchargement démarre.
 
 | Journée | Archive |
 |---|---|
-| J01 — Les réseaux et l'adressage IPv4 | [J01.zip](J01.zip) |
-| J02 — La virtualisation et le laboratoire | [J02.zip](J02.zip) |
-| J03 — Linux : le système, les droits et le réseau | [J03.zip](J03.zip) |
-| J04 — DHCP et DNS | [J04.zip](J04.zip) |
-| J05 — La révision et l'épreuve E6 | [J05.zip](J05.zip) |
+| J01 — Les réseaux et l'adressage IPv4 | [J01.zip](../../raw/main/J01.zip) |
+| J02 — La virtualisation et le laboratoire | [J02.zip](../../raw/main/J02.zip) |
+| J03 — Linux : le système, les droits et le réseau | [J03.zip](../../raw/main/J03.zip) |
+| J04 — DHCP et DNS | [J04.zip](../../raw/main/J04.zip) |
+| J05 — La révision et l'épreuve E6 | [J05.zip](../../raw/main/J05.zip) |
 
 ## J01 — Les réseaux et l'adressage IPv4
 
@@ -67,15 +65,16 @@ Aucun compte n'est nécessaire pour télécharger.
 
 ## Le projet EEAR : les schémas
 
-Les modèles de chaque devoir, et le schéma corrigé une fois le devoir rendu. Un `.drawio` s'ouvre dans
-draw.io : sur sa page, l'icône de téléchargement, puis dans draw.io **Fichier → Ouvrir depuis → Appareil**.
+Une archive par devoir : le modèle du schéma, et le schéma corrigé une fois le devoir rendu. Cliquez sur
+l'archive : le téléchargement démarre. Décompressez-la, puis ouvrez le `.drawio` dans draw.io :
+**Fichier → Ouvrir depuis → Appareil**.
 
-| Devoir | Schéma | Les fichiers |
-|---|---|---|
-| S1 | SCH-01, l'état des lieux | [SCH-00_etat-des-lieux_EEAR_v1.drawio](projet_EEAR/S1/SCH-00_etat-des-lieux_EEAR_v1.drawio) · [SCH-01_modele_etat-des-lieux_v1.drawio](projet_EEAR/S1/SCH-01_modele_etat-des-lieux_v1.drawio) · [SCH-01_corrige_etat-des-lieux_v1.drawio](projet_EEAR/S1/SCH-01_corrige_etat-des-lieux_v1.drawio) · [SCH-01_corrige_etat-des-lieux_v1.png](projet_EEAR/S1/SCH-01_corrige_etat-des-lieux_v1.png) |
-| S2 | SCH-02, la maquette virtuelle | [SCH-02_modele_maquette-vm_v1.drawio](projet_EEAR/S2/SCH-02_modele_maquette-vm_v1.drawio) · [SCH-02_corrige_maquette-virtuelle_v1.drawio](projet_EEAR/S2/SCH-02_corrige_maquette-virtuelle_v1.drawio) · [SCH-02_corrige_maquette-virtuelle_v1.png](projet_EEAR/S2/SCH-02_corrige_maquette-virtuelle_v1.png) |
-| S3 | SCH-03, les partages et les droits | [SCH-03_modele_partages-et-droits_v1.drawio](projet_EEAR/S3/SCH-03_modele_partages-et-droits_v1.drawio) · [SCH-03_modele_partages-et-droits_v1.png](projet_EEAR/S3/SCH-03_modele_partages-et-droits_v1.png) · le corrigé : après le rendu du 13/12 |
-| S4 | SCH-04, le DHCP et le DNS | [SCH-04_modele_dhcp-et-dns_v1.drawio](projet_EEAR/S4/SCH-04_modele_dhcp-et-dns_v1.drawio) · [SCH-04_modele_dhcp-et-dns_v1.png](projet_EEAR/S4/SCH-04_modele_dhcp-et-dns_v1.png) · le corrigé : après le rendu du 13/12 |
+| Devoir | Schéma | Archive | Ce qu'elle contient |
+|---|---|---|---|
+| S1 | SCH-01, l'état des lieux | [S1.zip](../../raw/main/projet_EEAR/S1.zip) | `SCH-00_etat-des-lieux_EEAR_v1.drawio` · `SCH-01_modele_etat-des-lieux_v1.drawio` · `SCH-01_corrige_etat-des-lieux_v1.drawio` · `SCH-01_corrige_etat-des-lieux_v1.png` |
+| S2 | SCH-02, la maquette virtuelle | [S2.zip](../../raw/main/projet_EEAR/S2.zip) | `SCH-02_modele_maquette-vm_v1.drawio` · `SCH-02_corrige_maquette-virtuelle_v1.drawio` · `SCH-02_corrige_maquette-virtuelle_v1.png` |
+| S3 | SCH-03, les partages et les droits | [S3.zip](../../raw/main/projet_EEAR/S3.zip) | `SCH-03_modele_partages-et-droits_v1.drawio` · `SCH-03_modele_partages-et-droits_v1.png` · le corrigé : après le rendu du 13/12 |
+| S4 | SCH-04, le DHCP et le DNS | [S4.zip](../../raw/main/projet_EEAR/S4.zip) | `SCH-04_modele_dhcp-et-dns_v1.drawio` · `SCH-04_modele_dhcp-et-dns_v1.png` · le corrigé : après le rendu du 13/12 |
 
 ## Les machines virtuelles
 
