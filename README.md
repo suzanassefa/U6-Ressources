@@ -86,3 +86,5 @@ l'empreinte de chacune, pour vérifier le téléchargement, et la marche à suiv
 | [SRV-DEB.ova](../../releases/download/VM/SRV-DEB.ova) | J03 | Le serveur Debian du laboratoire | 636 Mo |
 | [ALP-1.ova](../../releases/download/VM/ALP-1.ova) | J03 | Le poste client Alpine du laboratoire | 73 Mo |
 | [SRV-DEB-S3.ova](../../releases/download/VM/SRV-DEB-S3.ova) | S3 | Le serveur d'EEAR du devoir S3 | 657 Mo |
+| [SRV-DEB-S4.ova](../../releases/download/VM/SRV-DEB-S4.ova) | S4 | Le serveur d'EEAR du devoir S4 | 644 Mo |
+| [SRV-DEB-ET1.ova](../../releases/download/VM/SRV-DEB-ET1.ova) | ET1 | Le serveur d'EEAR de l'examen type ET1 | 648 Mo |
